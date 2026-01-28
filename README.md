@@ -1,0 +1,1 @@
+# soc-role-in-blue-team-tryhackme
